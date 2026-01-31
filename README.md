@@ -1,0 +1,1 @@
+A single landing page for a business portofolio.
